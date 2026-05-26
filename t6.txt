@@ -1,0 +1,22 @@
+# 6. git_notes.txt
+
+Git is a distributed version control system used to track changes in source code.
+It helps developers manage projects, collaborate with teams, and maintain code history.
+
+Features of Git:
+1. Tracks code changes
+2. Supports collaboration
+3. Allows branching and merging
+4. Maintains project history
+5. Helps in backup and recovery
+
+GitHub is a cloud-based platform used to host Git repositories.
+It allows developers to store, manage, and share projects online.
+
+Common Git Commands:
+1. git init
+2. git add .
+3. git commit -m "message"
+4. git push
+5. git pull
+6. git clone
